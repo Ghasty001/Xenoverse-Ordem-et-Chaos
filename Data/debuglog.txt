@@ -1,0 +1,183 @@
+
+
+================================================================
+
+[Started battle] Double trainer battle (1 trainer(s) vs. 1 trainer(s))
+"You are challenged by Redneck Quinn!"
+"Redneck Quinn sent out Weezing and Reindigo!"
+"Go! Sir Clucksalot and Ixix!"
+[Round order] Ixix (2), the opposing Reindigo (3), Sir Clucksalot (0), the opposing Weezing (1)
+[Ability triggered] The opposing Weezing's Neutralizing Gas
+"Neutralizing gas filled the area!"
+
+===== Round 1 =====
+
+[AI] Weezing is considering using Strange Steam against Sir Clucksalot (0)...
+[AI] Weezing is considering using Strange Steam against Ixix (2)...
+[AI] Weezing is considering using Icy Wind...
+[AI] Weezing is considering using Aromatic Mist against Reindigo (3)...
+[AI] Weezing is considering using Self-Destruct...
+[AI] Move choices for Weezing:
+   *   0.0% to use Strange Steam (target 0): score 193.5
+   *   0.0% to use Strange Steam (target 2): score 182.5
+   * 100.0% to use Icy Wind: score 338.75
+   *   0.0% to use Aromatic Mist (target 3): score 140.0
+   *   0.0% to use Self-Destruct: score 101
+   => will use Icy Wind
+
+[AI] Reindigo is considering using Frustration against Sir Clucksalot (0)...
+[AI] Reindigo is considering using Frustration against Ixix (2)...
+[AI] Reindigo is considering using Payback against Sir Clucksalot (0)...
+[AI] Reindigo is considering using Payback against Ixix (2)...
+[AI] Reindigo is considering using Pain Split against Sir Clucksalot (0)...
+[AI] Reindigo is considering using Pain Split against Ixix (2)...
+[AI] Reindigo is considering using Heart Stamp against Sir Clucksalot (0)...
+[AI] Reindigo is considering using Heart Stamp against Ixix (2)...
+[AI] Move choices for Reindigo:
+   *   0.0% to use Frustration (target 0): score 39.0
+   *   0.0% to use Frustration (target 2): score 91.0
+   *  47.3% to use Payback (target 0): score 216.5
+   *  52.7% to use Payback (target 2): score 218.5
+   *   0.0% to use Pain Split (target 0): score 75.0
+   *   0.0% to use Pain Split (target 2): score 90.0
+   *   0.0% to use Heart Stamp (target 0): score 59.0
+   *   0.0% to use Heart Stamp (target 2): score 191.0
+   => will use Payback (target 2)
+
+[Round order] Ixix (2), the opposing Reindigo (3), Sir Clucksalot (0), the opposing Weezing (1)
+
+[Use move] Ixix (2) used Hyper Voice
+"Ixix used Hyper Voice!"
+[HP change] The opposing Weezing lost 98 HP (140 -> 42)
+[HP change] The opposing Reindigo lost 79 HP (183 -> 104)
+"It's super effective on the opposing Weezing!"
+"It's super effective on the opposing Reindigo!"
+"The Earmuffs weakened the damage to the opposing Weezing!"
+[Item consumed] The opposing Weezing consumed its held Earmuffs
+"The Earmuffs weakened the damage to the opposing Reindigo!"
+[Item consumed] The opposing Reindigo consumed its held Earmuffs
+[Use move] The opposing Reindigo (3) used Payback
+"The opposing Reindigo used Payback!"
+[HP change] Ixix lost 72 HP (156 -> 84)
+[Use move] Sir Clucksalot (0) used Steel Wing
+"Sir Clucksalot used Steel Wing!"
+[HP change] The opposing Reindigo lost 104 HP (104 -> 0)
+"It's super effective!"
+"The opposing Reindigo fainted!"
+"Sir Clucksalot got a boosted 952 Exp. Points!"
+"Ixix got 840 Exp. Points!"
+"Your other Pokémon also gained Exp. Points!"
+[Use move] The opposing Weezing (1) used Icy Wind
+"The opposing Weezing used Icy Wind!"
+[HP change] Sir Clucksalot lost 22 HP (39 -> 17)
+[HP change] Ixix lost 17 HP (84 -> 67)
+[Stat change] Sir Clucksalot's Speed changed by -1 (0 -> -1)
+"Sir Clucksalot's Speed fell!"
+[Stat change] Ixix's Speed changed by -1 (0 -> -1)
+"Ixix's Speed fell!"
+
+[End of round 1]
+"Redneck Quinn sent out Manticoeur!"
+
+===== Round 2 =====
+
+[AI] Weezing is considering using Strange Steam against Sir Clucksalot (0)...
+[AI] Weezing is considering using Strange Steam against Ixix (2)...
+[AI] Weezing is considering using Icy Wind...
+[AI] Weezing is considering using Aromatic Mist against Manticoeur (3)...
+[AI] Weezing is considering using Self-Destruct...
+[AI] Move choices for Weezing:
+   *   0.0% to use Strange Steam (target 0): score 164.5
+   *   0.0% to use Strange Steam (target 2): score 179.5
+   * 100.0% to use Icy Wind: score 317.75
+   *   0.0% to use Aromatic Mist (target 3): score 140.0
+   *   0.0% to use Self-Destruct: score 105
+   => will use Icy Wind
+
+[AI] Manticoeur is considering using Poison Tail against Sir Clucksalot (0)...
+     move will not affect Sir Clucksalot
+     - 80: move will fail
+[AI] Manticoeur is considering using Poison Tail against Ixix (2)...
+[AI] Manticoeur is considering using Sucker Punch against Sir Clucksalot (0)...
+[AI] Manticoeur is considering using Sucker Punch against Ixix (2)...
+[AI] Manticoeur is considering using Play Rough against Sir Clucksalot (0)...
+[AI] Manticoeur is considering using Play Rough against Ixix (2)...
+[AI] Manticoeur is considering using Fell Stinger against Sir Clucksalot (0)...
+[AI] Manticoeur is considering using Fell Stinger against Ixix (2)...
+[AI] Move choices for Manticoeur:
+   *   0.0% to use Poison Tail (target 0): score 20
+   *   0.0% to use Poison Tail (target 2): score 107.75
+   * 100.0% to use Sucker Punch (target 0): score 370.5
+   *   0.0% to use Sucker Punch (target 2): score 324.5
+   *   0.0% to use Play Rough (target 0): score 175.5
+   *   0.0% to use Play Rough (target 2): score 119.5
+   *   0.0% to use Fell Stinger (target 0): score -4.5
+   *   0.0% to use Fell Stinger (target 2): score 139.5
+   => will use Sucker Punch (target 0)
+
+[Round order] The opposing Manticoeur (3), Ixix (2), the opposing Weezing (1), Sir Clucksalot (0)
+
+[Use move] The opposing Manticoeur (3) used Sucker Punch
+"The opposing Manticoeur used Sucker Punch!"
+[HP change] Sir Clucksalot lost 17 HP (17 -> 0)
+"Sir Clucksalot fainted!"
+[Use move] Ixix (2) used Hyper Voice
+"Ixix used Hyper Voice!"
+[HP change] The opposing Weezing lost 42 HP (42 -> 0)
+[HP change] The opposing Manticoeur lost 104 HP (124 -> 20)
+"It's super effective on the opposing Weezing!"
+"It's super effective on the opposing Manticoeur!"
+"The opposing Weezing fainted!"
+"The effects of the neutralizing gas wore off!"
+"The Earmuffs weakened the damage to the opposing Manticoeur!"
+[Item consumed] The opposing Manticoeur consumed its held Earmuffs
+"Ixix got 2257 Exp. Points!"
+"Your other Pokémon also gained Exp. Points!"
+
+[End of round 2]
+[Ability triggered] The opposing Manticoeur's Moody
+[Stat change] The opposing Manticoeur's Defense changed by +2 (0 -> 2)
+"The opposing Manticoeur's Defense rose sharply!"
+[Stat change] The opposing Manticoeur's Speed changed by -1 (0 -> -1)
+"The opposing Manticoeur's Speed fell!"
+"Your opponent's weak! Get 'em, WhiWhi!"
+
+===== Round 3 =====
+
+[AI] The opposing Weezing (1) is forced to use a multi-turn move
+[AI] Manticoeur is considering using Poison Tail against WhiWhi (0)...
+[AI] Manticoeur is considering using Poison Tail against Ixix (2)...
+[AI] Manticoeur is considering using Sucker Punch against WhiWhi (0)...
+[AI] Manticoeur is considering using Sucker Punch against Ixix (2)...
+[AI] Manticoeur is considering using Play Rough against WhiWhi (0)...
+[AI] Manticoeur is considering using Play Rough against Ixix (2)...
+[AI] Manticoeur is considering using Fell Stinger against WhiWhi (0)...
+[AI] Manticoeur is considering using Fell Stinger against Ixix (2)...
+[AI] Move choices for Manticoeur:
+   *   0.0% to use Poison Tail (target 0): score 183.75
+   *   0.0% to use Poison Tail (target 2): score 88.75
+   *   0.0% to use Sucker Punch (target 0): score 340.5
+   * 100.0% to use Sucker Punch (target 2): score 417.5
+   *   0.0% to use Play Rough (target 0): score 195.5
+   *   0.0% to use Play Rough (target 2): score 100.5
+   *   0.0% to use Fell Stinger (target 0): score 115.5
+   *   0.0% to use Fell Stinger (target 2): score 120.5
+   => will use Sucker Punch (target 2)
+
+[Round order] WhiWhi (0), the opposing Manticoeur (3), Ixix (2), the opposing Weezing (1)
+
+[Use move] WhiWhi (0) used Draining Kiss
+"WhiWhi used Draining Kiss!"
+[HP change] The opposing Manticoeur lost 20 HP (20 -> 0)
+"It's not very effective..."
+"The opposing Manticoeur fainted!"
+"The opposing Manticoeur had its energy drained!"
+"Ixix got 957 Exp. Points!"
+"WhiWhi got 638 Exp. Points!"
+
+===== Player won =====
+
+"You defeated Redneck Quinn!"
+"Holy...! He finally fell asleep!?"
+
+"You got $1,632 for winning!"

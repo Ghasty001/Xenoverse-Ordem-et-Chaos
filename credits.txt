@@ -31,22 +31,28 @@ Encounter list UI by ThatWelshOne_
 AutoMultiSave by http404Error
 Gen 9 pack 
 Level Based Ev System by DemICE
-Level Cap EX by Nononever
+Level Cap EX and PC sort by Nononever
 Portraits structure by Rainfall unit
+Bag Sort by Felicity
 
 Sprites
 The Smogon sprite community
+
 La Base de Sky (credits available also on DBK animated sprite)
 Diegotoon20 - Flabebe Floette Florges base sprites
 AshnixsLaw - Paldean wooper
-KingOfThe-X-Roads - Fidough and dachsbun fronts
+KingOfThe-X-Roads - Fidough and dachsbun fronts, Rotom Sound sprites
 NoelleMBrooks- Rookidee
 hellfire0Raptor- Nymble, Tarountula and H.Avalugg
-Kyledove - back Nacli and Naclstack, back fidough and dauchsbun
+Kyledove - Base for back Nacli, Naclstack, Fidough and Dauchsbun
 AshnixsLaw - Farigiraf
-mangalos810 - shroodle and grafaiai back, Tauros Paldea
+mangalos810 - Shroodle and grafaiai back, Tauros Paldea 
 Falgaia - Mega Altaria Front and Back Sprite
+Aronousqui20 - Mega gyarados/steelix/meowstic/floette
+Schlangan's resources for some tile bases
+Dr.Lava for the beta interpretation of Kamitora
 
 Arts
 Female Hippowdon artwork by TonOfDirt726
 Female Hippopotas artwork by Stiker326
+Stereo Rotom Sugimori style artwork by Pokepal15

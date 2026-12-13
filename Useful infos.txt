@@ -1,0 +1,59 @@
+THIS DOCUMENT IS FREE OF SPOILERS, HOWEVER LINKS TO WIKIS AND GUIDES TO FEATURES WILL BE PROVIDED
+
+Discord link: https://discord.gg/QpFqmFYkYH
+
+WikiDoc with stat changes, sprites and more: 
+https://docs.google.com/spreadsheets/d/1bOh4Of_kFcGFwivkXMmfKfFv55d24U_-dSZQ0rplIw0/edit?usp=sharing
+
+In depth Ordem stats and abilities: 
+https://docs.google.com/spreadsheets/d/1Ee6tP9NZpr1wzThycwrDtxFsFNsIKGWyXzsJl2CSgMk/edit?gid=226522429#gid=226522429 
+
+New and Old Moves & Abilities changes:
+https://docs.google.com/document/d/1n6Ipt-tJKnFm9wG2OfWtwXeQO-OVpxfle1Spt9nxA7c/edit?usp=sharing
+
+Encounter Tables for Public: 
+https://docs.google.com/spreadsheets/d/1ZoSiP4WX1NrUsWTss0_GxC_Ie1I4LhZkousXwYFkiiQ/edit?usp=sharing
+
+Trainer Tables for Public: 
+https://docs.google.com/spreadsheets/d/1c_pc-6td7o_P_-rAbhP91nHCa2pxIIjhB8Fefcp3A_o/edit?usp=sharing
+
+SHINY HUNT INFOS:
+The shiny chance is 1/2048.
+All OW encounters have a 1/100 chance of being shiny, except once you cannot soft-reset immediately in front. Starters aren't counted in this.
+Special rod encounters also have a 1/100 chance of being shiny. ONLY from the minigame.
+Gifts have double the chances of being shiny. Starters DO count for this.
+Masuda Method doesn't exist, since no trading exists, but to compensate, shinies have 3x more chance to appear from breeding, half the Masuda method.
+
+PASSWORDS:
+To unlock a Password, go to Hadwarf City's PokéCenter and talk to the Market Guy at the entrance. It unlocks after beating Elekid X and obtaining the PokéWES.
+
+LIST OF CURRENTLY AVAILABLE PASSWORDS:
+
+CHEMISTRYSET: Potions x20, Superpotions x8, Full heal x8.
+
+MINTYGIFT: One of each Nature Mints.
+
+CATCHEMALL: Pokéballs x20, Great Balls x10, Ultra Balls x5.
+
+GAMBLINGOT: A Quirky Masgot of a completely random cloak form, with its Hidden Ability.
+
+SMELLYALATER: A set of 3 Incenses, used to encounter only specific Types of mons in the Grass.
+
+RATKING: An Hardy Chimaooze.
+
+BACKINTHEDAYS: used to unlock the Retrodex and encountering Vintage Pokémon. Can be turned off by re-inserting the password. Look at "Vintage Guide" for more details on the matter.
+
+VINTAGE GUIDE:
+The vintage mechanic has been reworked to be only a skin change. This way, we don't have to import 200+ species and have to make awful movesets for them. 
+In order to unlock said mechanic, on a purely program talk you have to unlock the Retrodex. In the story, this will happen at the start of the postgame, removing the requirement for COMPLETING BOTH NORMAL AND XENO POKEDEX. However, before we do that, it's gonna take a while; therefore, we added a password called "BACKINTHEDAYS" to unlock the Retrodex. 
+
+With this, Pokèmon in the wild will have a standard 1/500 chance of appearing Vintage, and with every encounter you SEE in the wild, the chances will increase up to 250/500 for said Pokèmon's species. No need to defeat them in order to remove PP recovery shenanigans where you have to heal.
+
+Vintage Pokèmon cannot evolve into a non-Vintage Pokèmon (for example, with current graphics Electabuzz cannot evolve into Electivire, or Scyther into Kleavor), and they cannot produce an egg of a non-Vintage baby Pokèmon (Mantine will produce Vintage Mantine eggs, if the child is set to be Vintage, but not Mantyke).
+On the topic of breeding, if a parent is Vintage, the baby has a 50% chance to be Vintage as well. If both parents are Vintage, then it's a 100%, and if neither is, 0%.
+
+There's a list of Pokémon who have a vintage variants by default. We also made it so this list is updatable with Costum Graphics made the player... for fun. In order to make one, have a PNG file in the "Graphics/Costum Vintage" folder. The Retrodex then is updated upon launching the game, which means that, if you put a png called ELECTIVIRE, suddenly ELECTIVIRE has a Vintage variant.
+Only front is needed, but obviously, while not needed, having a back and an icon "Graphics/Pokemon/Icons" doesn't hurt.
+WARNING: Remember, despite being tested to be safe in this specific instance, it's better to not mess with Graphics while the game is running. Close the game and then relaunch it upon making this operation.
+
+And finally.... VINTAGE POKEMON CAN BE SHINY. Do what you want with this information :)

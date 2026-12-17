@@ -19,10 +19,17 @@ https://docs.google.com/spreadsheets/d/1c_pc-6td7o_P_-rAbhP91nHCa2pxIIjhB8Fefcp3
 
 SHINY HUNT INFOS:
 The shiny chance is 1/2048.
-All OW encounters have a 1/100 chance of being shiny, except once you cannot soft-reset immediately in front. Starters aren't counted in this.
+
 Special rod encounters also have a 1/100 chance of being shiny. ONLY from the minigame.
+
+All OW encounters have a 1/100 chance of being shiny, except once you cannot soft-reset immediately in front. Starters aren't counted in this.
 Gifts have double the chances of being shiny. Starters DO count for this.
-Masuda Method doesn't exist, since no trading exists, but to compensate, shinies have 3x more chance to appear from breeding, half the Masuda method.
+
+The starter informations like shininess, are determined before jumping out the window.
+
+When soft-resetting for a gift, a text stating "You obtained YYY" will appear. If the Pokémon is actually shiny, that YYY is gonna be yellow. 
+
+Masuda Method doesn't exist, since no trading exists, but to compensate, shinies have 3x more chance to appear from breeding, half the Masuda method. Eggs have a costum shiny sprite.
 
 PASSWORDS:
 To unlock a Password, go to Hadwarf City's PokéCenter and talk to the Market Guy at the entrance. It unlocks after beating Elekid X and obtaining the PokéWES.
